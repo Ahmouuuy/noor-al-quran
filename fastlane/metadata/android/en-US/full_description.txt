@@ -1,0 +1,14 @@
+An Arabic Islamic library in one app, built to work well with screen readers and mostly usable offline.
+
+Content:
+• The full Quran (Hafs 'an 'Asim) with Tafsir al-Muyassar for every verse.
+• Recitation by several reciters (audio needs a connection).
+• Prayer times calculated on the device from your location or a city you pick.
+• Azkar from Hisn al-Muslim with a counter; every dhikr shows its source.
+• Hadith and Qudsi hadith from the two Sahihs, with their numbers.
+• Creed: al-'Aqidah al-Tahawiyyah and Lum'at al-I'tiqad.
+• Prophetic biography, Hajj and Umrah rites, al-Bidaya wa-n-Nihaya, and chapters of fiqh.
+
+Every religious text shows its source. No ads, no tracking, no accounts.
+
+App by Ahmed Hassan (احمد حسن). Open source under GPL-3.0.

@@ -1,0 +1,33 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.ahmed.quranapp'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.ahmed.quranapp'
+        minSdk 24
+        targetSdk 34
+        versionCode 22
+        versionName '2.0.1'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    // Reproducible, dependency-free: no third-party libraries at all.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+}
